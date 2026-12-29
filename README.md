@@ -23,9 +23,9 @@ Trabajo en la intersección entre **políticas públicas agrarias**, **seguros a
 
 #### 📂 Proyectos destacados
 
-- **[app-sac-net](https://github.com/ivanmena2021/app-sac-net)** — Sistema de reportería del Seguro Agrícola Catastrófico. Arquitectura Clean con .NET 8 Blazor + Python FastAPI, incluye módulo de consultas en lenguaje natural con Claude.
-- **[coopera](https://github.com/ivanmena2021/coopera)** — Índice paramétrico de sequía para Puno (>3600 msnm) basado en datos PISCO de SENAMHI, con simulador Monte Carlo y dashboard Streamlit.
-- **[app-sac](https://github.com/ivanmena2021/app-sac)** — Versión Streamlit del generador de reportes SAC, desplegado en la nube.
+- **app-sac-net** (repositorio privado, demostración a solicitud) — Sistema de reportería del Seguro Agrícola Catastrófico. Arquitectura Clean con .NET 8 Blazor + Python FastAPI, incluye módulo de consultas en lenguaje natural con Claude.
+- **coopera** (repositorio privado, demostración a solicitud) — Índice paramétrico de sequía para Puno (>3600 msnm) basado en datos PISCO de SENAMHI, con simulador Monte Carlo y dashboard Streamlit.
+- **app-sac** (repositorio privado, demostración a solicitud) — Versión Streamlit del generador de reportes SAC, desplegado en la nube.
 
 ---
 
